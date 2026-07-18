@@ -1,4 +1,4 @@
-FROM custom-base-os:latest
+FROM ubuntu24-vnc:latest
 
 # ------------------------------------------------------------------
 # Graphics & Hardware Acceleration Support
